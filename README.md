@@ -31,6 +31,7 @@ Each letter stands for a feature:
 - **Rename** a session: the name is the one `/rename` sets, so `claude --resume` shows it too.
 - **Start a new session** in a recent folder or any other folder, or in a git worktree, new or existing, so that parallel sessions do not touch the same files. A worktree session is named after its worktree, and ⎇ marks it in the list, wherever the worktree is.
 - **Obfuscate** the title of a sensitive conversation: three stand-in words in italics replace it in the list and the grid, and the real title shows while the pointer is over it.
+- **Reload** a conversation to start its `claude` process again in place: its system console and its text editor stay open.
 - **Unload** a conversation to free the memory of its `claude` process.
 - **Files as Markdown**: drop a Word, Excel, PowerPoint or PDF file on a console, and Claude gets the path of a Markdown copy, converted on your computer.
 - **Delete** a conversation, or a worktree with its conversations and, if you choose, its branch.
@@ -71,6 +72,7 @@ The installers are not code-signed yet, so the first launch shows a warning:
 | New session in an existing worktree | **+** → Add existing worktree…, then the repository and one of its worktrees, created by Claude Code or by `git worktree add` |
 | Rename | `F2`, double-click the title, or **⋯** → Rename |
 | Let two sessions talk | **⋯** → Copy name for other sessions, on a running session: copies the name Claude uses to message it (not its title in the list), to paste in another session, as in "send a message to emilio-11" |
+| Reload a conversation | **⋯** → Reload conversation: starts its `claude` process again on the same conversation, for example after an update of Claude Code; the console, its system console and its text editor stay in place |
 | Unload a conversation | **⋯** → Unload conversation: stops its `claude` process and frees its console |
 | Delete a conversation or a worktree | **⋯** → Delete…: permanently deletes the conversation's transcript; the project folder is not touched. On a session in a worktree, boxes choose what goes: the conversation (checked), the worktree with its folder, its uncommitted changes and every conversation started in it, and its branch. git must be in the PATH to delete a worktree |
 | Hide a title | **⋯** → Obfuscate title; point at the stand-in words to read the real title; **⋯** → Stop obfuscating title to show it again |
@@ -123,7 +125,7 @@ On the phone, the list and the console each take the whole screen, and the back 
 - Do not open in Emilio a session that is already open in another terminal: two `claude` processes would write to the same session.
 - Closing Emilio stops the running sessions. It asks for confirmation only when Claude is working in at least one of them.
 - Deleting a conversation or a worktree cannot be undone. Both ask for confirmation, with Cancel selected. A running console is stopped first; if Claude Code does not stop in time, nothing is deleted.
-- Unloading a conversation or closing Emilio asks Claude to quit, which takes a few seconds, so that it shuts down cleanly. A session in a git worktree is stopped at once instead: on quitting, Claude Code would delete an unchanged worktree, or wait for an answer about a changed one. Its worktree stays locked until the session is resumed; to remove it by hand, run `git worktree unlock <path>` first.
+- Unloading or reloading a conversation, or closing Emilio, asks Claude to quit, which takes a few seconds, so that it shuts down cleanly. A session in a git worktree is stopped at once instead: on quitting, Claude Code would delete an unchanged worktree, or wait for an answer about a changed one. Its worktree stays locked until the session is resumed; to remove it by hand, run `git worktree unlock <path>` first.
 - The system console of a session ends with it, and everything running in it is killed without warning to the programs: a script gets no Ctrl+C and runs no cleanup. When a command runs there, unloading the session, deleting it, closing the console or closing Emilio asks first. A command started in the background (`Start-Job`, `&`) or in another window is not seen.
 - Linux is not supported yet.
 
