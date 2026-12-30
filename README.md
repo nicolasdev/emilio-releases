@@ -133,10 +133,11 @@ On the phone, the list and the console each take the whole screen, and the back 
 
 ## Feedback
 
+- **A question?** Write to [info@creaspira.ca](mailto:info@creaspira.ca).
 - **Found a bug?** [Open an issue](https://github.com/nicolasdev/emilio-releases/issues/new/choose) with your Emilio version and the steps that lead to it.
 - **An idea or a suggestion?** Post it in [Ideas](https://github.com/nicolasdev/emilio-releases/discussions/categories/ideas), where others can vote for it.
 
-Both need a free GitHub account.
+Bug reports and ideas need a free GitHub account.
 
 ## License
 
