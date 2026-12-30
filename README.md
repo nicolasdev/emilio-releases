@@ -139,6 +139,10 @@ On the phone, the list and the console each take the whole screen, and the back 
 
 Bug reports and ideas need a free GitHub account.
 
+## Support Emilio
+
+Emilio is free. If it is useful to you, you can [support its development](https://buy.stripe.com/6oU9AT5rRbpjabb2Sg0sU00) with the amount of your choice, on Stripe's page, in your browser: Emilio sees neither your card nor who paid. Settings (⚙) → Support opens the same page. Every 5 to 7 days, Emilio asks once when it starts, never in its first days: "Later" asks again 5 to 7 days later, "I already supported it" or "Support" leave you alone for six months.
+
 ## License
 
 Emilio is freeware: free to use, for personal or commercial purposes. See [LICENSE](LICENSE).
